@@ -17,8 +17,21 @@ export async function getFeedback(): Promise<Feedback[]> {
   }
 }
 
-export async function addFeedback(name: string, message: string): Promise<void> {
-  const all = await getFeedback();
-  all.push({ id: Date.now(), name, message });
-  await writeFile(file, JSON.stringify(all, null, 2));
+// Writes wait for each other (a simple queue) so two requests in the same
+// process cannot read the file at the same time and overwrite each other.
+let writeQueue: Promise<unknown> = Promise.resolve();
+
+// Lab 8 change: now RETURNS the new item (Lab 7 code ignores the result).
+export function addFeedback(name: string, message: string): Promise<Feedback> {
+  const job = writeQueue.then(async () => {
+    const all = await getFeedback();
+    const lastId = all.reduce((max, item) => Math.max(max, item.id), 0);
+    // Date.now() as before, but never equal to or lower than an existing id
+    const item: Feedback = { id: Math.max(Date.now(), lastId + 1), name, message };
+    all.push(item);
+    await writeFile(file, JSON.stringify(all, null, 2));
+    return item;
+  });
+  writeQueue = job.catch(() => undefined); // a failed write must not block the queue
+  return job;
 }
