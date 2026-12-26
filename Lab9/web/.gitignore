@@ -17,6 +17,9 @@
 /.next/
 /out/
 
+/data/pgdata/
+/data/feedback.json
+
 # production
 /build
 
@@ -39,5 +42,3 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-/data/pgdata/
-/data/feedback.json

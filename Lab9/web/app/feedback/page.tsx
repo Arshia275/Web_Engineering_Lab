@@ -1,5 +1,6 @@
 import { getFeedback } from "@/lib/feedback";
 import { saveFeedback } from "./actions";
+import LivePreview from "./LivePreview";
 
 export const metadata = { title: "Feedback" };
 
@@ -22,6 +23,7 @@ export default async function FeedbackPage() {
         </p>
         <button type="submit">Send</button>
       </form>
+      <LivePreview />
 
       <h2>Messages ({items.length})</h2>
       <ul>

@@ -28,7 +28,7 @@ export async function getCurrentUser() {
   if (!token) return null;
 
   const [row] = await db
-    .select({ name: users.name, email: users.email, expiresAt: sessions.expiresAt })
+    .select({ id: users.id, name: users.name, email: users.email, role: users.role, expiresAt: sessions.expiresAt })
     .from(sessions)
     .innerJoin(users, eq(users.id, sessions.userId))
     .where(eq(sessions.id, sha256(token)));

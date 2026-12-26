@@ -22,6 +22,7 @@ export const bookings = pgTable(
       .notNull()
       .references(() => slots.id),
     student: text("student").notNull(),
+    userId: integer("user_id").references(() => users.id),
   },
   (t) => [unique("one_booking_per_student").on(t.slotId, t.student)],
 );
@@ -47,6 +48,7 @@ export const users = pgTable("users", {
   name: text("name").notNull(),
   email: text("email").notNull().unique(),
   passwordHash: text("password_hash").notNull(),
+  role: text("role").notNull().default("student"),
 });
 
 export const sessions = pgTable("sessions", {
