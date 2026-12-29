@@ -1,0 +1,75 @@
+{
+  "node": {
+    "009a005e4ac62677b224e85caea6123ed583d61b12": {
+      "workers": {
+        "app/groups/[id]/page": {
+          "moduleId": 46026,
+          "async": true
+        }
+      },
+      "exportedName": "logout",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    },
+    "40e6a803031977db689bf9eca8c8ef712017eafe8f": {
+      "workers": {
+        "app/groups/[id]/page": {
+          "moduleId": 46026,
+          "async": true
+        }
+      },
+      "exportedName": "deleteGroup",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    },
+    "40f51f45269763746ad9d2b11e74642a8f613bb9a9": {
+      "workers": {
+        "app/groups/[id]/page": {
+          "moduleId": 46026,
+          "async": true
+        }
+      },
+      "exportedName": "leaveGroup",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    },
+    "607855b27b53e1090a5d2d0d0d833566a121838eb1": {
+      "workers": {
+        "app/groups/[id]/page": {
+          "moduleId": 46026,
+          "async": true
+        }
+      },
+      "exportedName": "createGroup",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    },
+    "60876147e3d7e52b90b2cc7859946131cb81e3cbfa": {
+      "workers": {
+        "app/groups/[id]/page": {
+          "moduleId": 46026,
+          "async": true
+        }
+      },
+      "exportedName": "register",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    },
+    "608b250d8a1843acb059cb8a9de74d5ef24f9eecfa": {
+      "workers": {
+        "app/groups/[id]/page": {
+          "moduleId": 46026,
+          "async": true
+        }
+      },
+      "exportedName": "joinGroup",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    },
+    "60b56b06d1b752c2a0a5c901718d2ee27b6670eaef": {
+      "workers": {
+        "app/groups/[id]/page": {
+          "moduleId": 46026,
+          "async": true
+        }
+      },
+      "exportedName": "login",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    }
+  },
+  "edge": {}
+}

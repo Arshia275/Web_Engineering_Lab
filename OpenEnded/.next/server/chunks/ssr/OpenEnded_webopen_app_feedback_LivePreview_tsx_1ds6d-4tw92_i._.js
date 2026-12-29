@@ -1,0 +1,3 @@
+module.exports=[21884,a=>{"use strict";var b=a.i(74749),c=a.i(15089);a.s(["default",0,function(){let a=(0,c.useRef)(null);return(0,b.jsxs)("p",{children:[(0,b.jsxs)("label",{children:["Preview as you type"," ",(0,b.jsx)("input",{name:"preview",onChange:b=>{a.current&&(a.current.textContent=b.target.value)}})]}),(0,b.jsx)("br",{}),(0,b.jsx)("span",{id:"preview-box",ref:a})]})}])}];
+
+//# sourceMappingURL=OpenEnded_webopen_app_feedback_LivePreview_tsx_1ds6d-4tw92_i._.js.map

@@ -35,3 +35,19 @@
 
 **What I rejected or changed**
 - Nothing in the lab code was rejected. (Edit this line if you changed something.)
+
+## Week 12 - SQL injection and SSRF
+
+**What AI generated / explained:** I used Claude (Anthropic) to explain the lab steps and the difference between the unsafe and safe versions, and to draft my answers in SECURITY-NOTES.md. The lab statement itself provided the code for lib/search.ts, app/search/page.tsx, scripts/internal.mts and app/api/preview/route.ts.
+
+**What I checked or changed:**
+- Typed the unsafe search and ran it: "Lab" returned Thursday and Friday, a single quote caused a server error, and the UNION payload listed users' emails and password hashes.
+- Replaced the search with Drizzle's ilike (parameterised) and repeated all three searches: "Lab" still found 2 rows and the quote and payload found nothing with no error.
+- Built the unsafe link preview, ran the internal service on port 4000, and confirmed the server returned the Internal Admin page (SSRF).
+- Replaced the preview with an https-only allowlist, exact hostname match, redirect: "manual" and a 3 second timeout, and tested four addresses. Only https://example.com worked.
+- Wrote the answers in SECURITY-NOTES.md in my own words.
+- Committed only the fixed versions, not the unsafe ones.
+
+**What I rejected:** Nothing.
+
+**Note:** I attacked only my own project on my own computer.

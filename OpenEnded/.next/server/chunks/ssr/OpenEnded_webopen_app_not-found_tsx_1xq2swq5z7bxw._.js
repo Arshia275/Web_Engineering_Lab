@@ -1,0 +1,3 @@
+module.exports=[60498,a=>{"use strict";var b=a.i(60072),c=a.i(47407);a.s(["default",0,function(){return(0,b.jsxs)(b.Fragment,{children:[(0,b.jsx)("h1",{children:"404: Not found"}),(0,b.jsx)("p",{children:"This page or group does not exist."}),(0,b.jsx)(c.default,{href:"/",children:"Back to all groups"})]})}])},36744,function(a){a.n(a.i(60498))}];
+
+//# sourceMappingURL=OpenEnded_webopen_app_not-found_tsx_1xq2swq5z7bxw._.js.map

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/Semester%205/Web/Web%20Labs/OpenEnded/webopen/app/not-found.tsx"],"sourcesContent":["import Link from \"next/link\";\n\nexport default function NotFound() {\n  return (\n    <>\n      <h1>404: Not found</h1>\n      <p>This page or group does not exist.</p>\n      <Link href=\"/\">Back to all groups</Link>\n    </>\n  );\n}\n"],"names":["NotFound","href"],"mappings":";;;;;AAAA;;;AAEe,SAASA;IACtB,qBACE;;0BACE,sQAAC;0BAAG;;;;;;0BACJ,sQAAC;0BAAE;;;;;;0BACH,sQAAC,kNAAI;gBAACC,MAAK;0BAAI;;;;;;;;;;;;AAGrB"}}]
+}

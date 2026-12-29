@@ -1,0 +1,147 @@
+/* [project]/OpenEnded/webopen/app/globals.css [app-client] (css) */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: #1a1a1a;
+  background: #fafafa;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+header {
+  background: #1f3a5f;
+}
+
+nav {
+  color: #fff;
+  align-items: center;
+  gap: 1rem;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: .75rem 1rem;
+  display: flex;
+}
+
+nav a {
+  color: #fff;
+}
+
+nav form {
+  margin: 0;
+}
+
+.brand {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.spacer {
+  flex: 1;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+a {
+  color: #0b4f9c;
+}
+
+button {
+  font: inherit;
+  color: #fff;
+  cursor: pointer;
+  background: #1f3a5f;
+  border: 1px solid #1f3a5f;
+  border-radius: 6px;
+  padding: .4rem .9rem;
+}
+
+nav button {
+  background: none;
+  border-color: #fff;
+}
+
+button.danger {
+  background: #8a1c1c;
+  border-color: #8a1c1c;
+  margin-top: 1rem;
+}
+
+button:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+input, textarea {
+  font: inherit;
+  border: 1px solid #777;
+  border-radius: 6px;
+  width: 100%;
+  padding: .4rem;
+}
+
+.form {
+  gap: .9rem;
+  max-width: 420px;
+  display: grid;
+}
+
+.form label {
+  gap: .25rem;
+  display: grid;
+}
+
+.search {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  margin-bottom: 1rem;
+  display: flex;
+}
+
+.search input {
+  flex: 1;
+  width: auto;
+  min-width: 12rem;
+}
+
+.cards {
+  gap: .75rem;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: .75rem 1rem;
+}
+
+.card h2 {
+  margin: 0 0 .25rem;
+  font-size: 1.15rem;
+}
+
+.card p {
+  margin: .1rem 0;
+}
+
+.error {
+  color: #8a1c1c;
+  margin: 0;
+  font-weight: 600;
+}
+
+.description {
+  white-space: pre-wrap;
+}
+
+/*# sourceMappingURL=OpenEnded_webopen_app_globals_1adrb6kq-3e8r.css.map*/

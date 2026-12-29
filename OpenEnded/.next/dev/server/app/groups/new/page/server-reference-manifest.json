@@ -1,0 +1,75 @@
+{
+  "node": {
+    "009daa8b3eb4b54c793be0460cf0e90ea1d94f92c6": {
+      "workers": {
+        "app/groups/new/page": {
+          "moduleId": "[project]/OpenEnded/webopen/.next-internal/server/app/groups/new/page/actions.js { ACTIONS_MODULE0 => \"[project]/OpenEnded/webopen/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true
+        }
+      },
+      "exportedName": "logout",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    },
+    "40064eebb6e61c17d9844534df94665c1497a8d14d": {
+      "workers": {
+        "app/groups/new/page": {
+          "moduleId": "[project]/OpenEnded/webopen/.next-internal/server/app/groups/new/page/actions.js { ACTIONS_MODULE0 => \"[project]/OpenEnded/webopen/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true
+        }
+      },
+      "exportedName": "leaveGroup",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    },
+    "40daeb9a72d359eb813e01f755d97cab8315df65d7": {
+      "workers": {
+        "app/groups/new/page": {
+          "moduleId": "[project]/OpenEnded/webopen/.next-internal/server/app/groups/new/page/actions.js { ACTIONS_MODULE0 => \"[project]/OpenEnded/webopen/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true
+        }
+      },
+      "exportedName": "deleteGroup",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    },
+    "6043616e0b48a387f5c330313e341c9800551639a4": {
+      "workers": {
+        "app/groups/new/page": {
+          "moduleId": "[project]/OpenEnded/webopen/.next-internal/server/app/groups/new/page/actions.js { ACTIONS_MODULE0 => \"[project]/OpenEnded/webopen/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true
+        }
+      },
+      "exportedName": "register",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    },
+    "605fcbf4428994a1738106e509f80dafaeaaa41987": {
+      "workers": {
+        "app/groups/new/page": {
+          "moduleId": "[project]/OpenEnded/webopen/.next-internal/server/app/groups/new/page/actions.js { ACTIONS_MODULE0 => \"[project]/OpenEnded/webopen/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true
+        }
+      },
+      "exportedName": "login",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    },
+    "60d44e81241cfd39ec655d3d40ba00fb734440f1d4": {
+      "workers": {
+        "app/groups/new/page": {
+          "moduleId": "[project]/OpenEnded/webopen/.next-internal/server/app/groups/new/page/actions.js { ACTIONS_MODULE0 => \"[project]/OpenEnded/webopen/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true
+        }
+      },
+      "exportedName": "joinGroup",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    },
+    "60d6600f1ac89975705a975a75698b077ad4f011ef": {
+      "workers": {
+        "app/groups/new/page": {
+          "moduleId": "[project]/OpenEnded/webopen/.next-internal/server/app/groups/new/page/actions.js { ACTIONS_MODULE0 => \"[project]/OpenEnded/webopen/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true
+        }
+      },
+      "exportedName": "createGroup",
+      "filename": "OpenEnded/webopen/app/actions.ts"
+    }
+  },
+  "edge": {}
+}

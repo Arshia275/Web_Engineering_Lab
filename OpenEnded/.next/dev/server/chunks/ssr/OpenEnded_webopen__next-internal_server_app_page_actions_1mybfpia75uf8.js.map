@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 34, "column": 0}, "map": {"version":3,"sources":["file:///D:/Semester%205/Web/Web%20Labs/OpenEnded/webopen/.next-internal/server/app/page/actions.js%20(server%20actions%20loader)"],"sourcesContent":["export {logout as '009daa8b3eb4b54c793be0460cf0e90ea1d94f92c6'} from 'ACTIONS_MODULE0'\nexport {leaveGroup as '40064eebb6e61c17d9844534df94665c1497a8d14d'} from 'ACTIONS_MODULE0'\nexport {deleteGroup as '40daeb9a72d359eb813e01f755d97cab8315df65d7'} from 'ACTIONS_MODULE0'\nexport {register as '6043616e0b48a387f5c330313e341c9800551639a4'} from 'ACTIONS_MODULE0'\nexport {login as '605fcbf4428994a1738106e509f80dafaeaaa41987'} from 'ACTIONS_MODULE0'\nexport {joinGroup as '60d44e81241cfd39ec655d3d40ba00fb734440f1d4'} from 'ACTIONS_MODULE0'\nexport {createGroup as '60d6600f1ac89975705a975a75698b077ad4f011ef'} from 'ACTIONS_MODULE0'\n"],"names":[],"mappings":";AAAA"}}]
+}
